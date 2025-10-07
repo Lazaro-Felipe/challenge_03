@@ -1,5 +1,0 @@
-ID,Nome,Modulo,Prioridade,Status,Endpoint,Metodo,Descricao,Resultado_Esperado,Resultado_Obtido
-TC001,Login com Credenciais Válidas,Autenticação,Alta,PASSOU,/login,POST,Realizar login com credenciais válidas,Status 200 e token Bearer,Token gerado com sucesso
-TC002,Criar Usuário Válido,Usuários,Alta,PASSOU,/usuarios,POST,Criar usuário com dados válidos,Status 201 - usuário criado,Usuário criado com sucesso
-TC003,Criar Produto Válido,Produtos,Alta,PASSOU,/produtos,POST,Criar produto com dados válidos e token,Status 201 - produto criado,Produto criado com sucesso
-TC004,Listar Carrinhos,Carrinhos,Média,PASSOU,/carrinhos,GET,Listar carrinhos existentes,Status 200 - lista de carrinhos,Lista retornada com sucesso
